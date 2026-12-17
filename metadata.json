@@ -1,0 +1,6 @@
+{
+  "name": "Bestiario Arcano",
+  "description": "Juego táctico de cartas de monstruos con Fuerza, Resistencia y Técnica, 9 rarezas, tienda de sobres, sobre diario, pase de batalla de 150 niveles y multijugador online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
